@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JZ Browser – New Lite &amp; Fast Browser for Android</title>
-<meta name="description" content="JZ Browser is a new, lite and fast browser for Android. Built-in ad blocker, speed dial, dark mode and download manager. Only about 4 MB and works well on phones with 1 GB RAM.">
+<meta name="description" content="JZ Browser is a new browser app for Android: lite and fast. Built-in ad blocker, speed dial, dark mode and download manager. Only about 4 MB and works well on phones with 1 GB RAM.">
 <link rel="canonical" href="https://jzbrowser.net/">
 <link rel="icon" href="/images/jz-browser-icon.png">
 <meta name="theme-color" content="#0f1d3d">
@@ -35,6 +35,13 @@
   },
   "publisher": {"@type": "Organization", "name": "JZme"}
 }
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is JZ Browser a new browser?","acceptedAnswer":{"@type":"Answer","text":"Yes. JZ Browser is a new, free Android browser from Bangladesh, made to be fast on low-RAM phones."}},
+{"@type":"Question","name":"Which new app is good for browsing and downloads?","acceptedAnswer":{"@type":"Answer","text":"JZ Browser blocks ads, saves data and has its own download manager, in one small app of about 4 MB."}},
+{"@type":"Question","name":"Where can I get the new JZ Browser app?","acceptedAnswer":{"@type":"Answer","text":"It is free on Google Play. No sign-up is needed."}}]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,6 +95,22 @@ h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--orange) 55%,var(--pi
 /* features */
 section{padding:56px 0}
 h2{font:400 clamp(30px,8vw,44px)/1 "Anton",Impact,sans-serif;text-transform:uppercase;text-align:center;margin:0 0 10px}
+.faq{max-width:560px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.faq summary{font-weight:800;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--orange)}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{color:var(--muted);margin:8px 0 0;font-size:15px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:18px}
+.apps a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px;text-decoration:none;min-width:0}
+.apps img{width:48px;height:48px;border-radius:12px;flex:none}
+.apps span{display:flex;flex-direction:column;min-width:0;flex:1}
+.apps small{color:var(--orange);font-weight:800;font-size:11px;letter-spacing:.04em}
+.apps strong{font-size:16px;line-height:1.25}
+.apps em{font-style:normal;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.apps b{color:var(--orange);margin-left:auto}
+@media (max-width:360px){.apps{grid-template-columns:1fr}}
 .sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:36ch}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
 .grid li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 16px}
@@ -129,6 +152,10 @@ footer a{text-decoration:none;font-weight:600;color:var(--ink)}
 </div></header>
 
 <main>
+  <div class="wrap"><nav class="apps" aria-label="Our apps">
+    <a href="https://play.google.com/store/apps/details?id=com.jz.browser"><img src="/images/jz-browser-icon.png" alt="JZ Browser, new browser for Android"><span><small>NEW BROWSER</small><strong>JZ Browser</strong><em>Get it on Google Play</em></span><b>&rarr;</b></a>
+    <a href="https://play.google.com/store/apps/details?id=com.jziq.master"><img src="/images/jziq-icon.png" alt="JZ IQ, new learning app"><span><small>NEW APP</small><strong>JZ IQ</strong><em>Get it on Google Play</em></span><b>&rarr;</b></a>
+  </nav></div>
   <div class="hero"><div class="wrap">
     <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
     <img class="icon" src="/images/jz-browser-icon.png" alt="JZ Browser icon" width="128" height="128">
@@ -160,6 +187,16 @@ footer a{text-decoration:none;font-weight:600;color:var(--ink)}
       <li><div class="ico c"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7.5 10.5L12 15l4.5-4.5"/><path d="M4 19h16"/></svg></div><strong>Smart downloader<span class="badge">Premium</span></strong><span>See real file sizes before you download.</span></li>
       <li class="wide"><div class="ico o"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></div><div><strong>Light on your phone</strong><span>Works well even on phones with 1 GB RAM.</span></div></li>
     </ul>
+  </div></section>
+
+  <section id="faq"><div class="wrap">
+    <h2>New browser for Android</h2>
+    <p class="sub">Looking for a new browser or a new app that stays light? Quick answers.</p>
+    <div class="faq">
+      <details open><summary>Is JZ Browser a new browser?</summary><p>Yes. JZ Browser is a new, free Android browser from Bangladesh, made to be fast on low-RAM phones.</p></details>
+      <details><summary>Which new app is good for browsing and downloads?</summary><p>JZ Browser blocks ads, saves data and has its own download manager, in one small app of about 4&nbsp;MB.</p></details>
+      <details><summary>Where can I get the new JZ Browser app?</summary><p>It is free on Google Play. No sign-up is needed.</p></details>
+    </div>
   </div></section>
 
   <section class="tint"><div class="wrap">
