@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lite Browser for 1 GB RAM Android Phones | JZ Browser</title>
+<meta name="description" content="JZ Browser is a free lite browser for Android phones with 1 GB RAM. Small app, ad blocker and Data Saver, plus simple tips to keep an old phone quick.">
+<link rel="canonical" href="https://jzbrowser.net/lite-browser.html">
+<link rel="icon" href="/images/jz-browser-icon.png">
+<meta name="theme-color" content="#0f1d3d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lite Browser for 1 GB RAM Android Phones | JZ Browser">
+<meta property="og:description" content="JZ Browser is a free lite browser for Android phones with 1 GB RAM. Small app, ad blocker and Data Saver, plus simple tips to keep an old phone quick.">
+<meta property="og:url" content="https://jzbrowser.net/lite-browser.html">
+<meta property="og:image" content="https://jzbrowser.net/images/jz-browser-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Lite Browser for 1 GB RAM Android Phones | JZ Browser", "description": "JZ Browser is a free lite browser for Android phones with 1 GB RAM. Small app, ad blocker and Data Saver, plus simple tips to keep an old phone quick.", "url": "https://jzbrowser.net/lite-browser.html", "inLanguage": "en", "about": {"@type": "MobileApplication", "name": "JZ Browser", "operatingSystem": "Android", "applicationCategory": "UtilitiesApplication", "url": "https://jzbrowser.net/", "installUrl": "https://play.google.com/store/apps/details?id=com.jz.browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, "author": {"@id": "https://jzbrowser.net/about/#person"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is JZ Browser free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The browser is free to use. Premium is optional."}}, {"@type": "Question", "name": "Does it work on phones with more RAM?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs on new phones too, with the same features."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Install it and start browsing."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --soft:#f3f5fb; --card:#ffffff; --ink:#0f1d3d; --muted:#5a6785; --line:#e1e6f0;
+  --cyan:#22b3f0; --orange:#ff7a2f; --pink:#d63ccf; --on-dark:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1020; --soft:#121a2e; --card:#151e35; --ink:#eef2fb; --muted:#a3aec8; --line:#24304d; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:17px}
+.brand img{width:34px;height:34px;border-radius:10px}
+.get{background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;text-align:center;padding:52px 0 60px}
+.glow{position:absolute;border-radius:50%;filter:blur(40px);opacity:.35;z-index:-1}
+.g1{width:260px;height:260px;background:var(--cyan);left:-90px;top:10px}
+.g2{width:240px;height:240px;background:var(--orange);right:-90px;top:120px}
+.g3{width:220px;height:220px;background:var(--pink);left:30%;bottom:-120px}
+.icon{width:128px;height:128px;border-radius:32px;background:#fff;box-shadow:0 18px 40px rgba(15,29,61,.18);padding:6px}
+.eyebrow{display:inline-block;margin:24px 0 10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+h1{font:400 clamp(46px,13vw,80px)/.95 "Anton",Impact,sans-serif;text-transform:uppercase;margin:0 0 14px;letter-spacing:.01em}
+h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--orange) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--muted);font-size:18px;max-width:30ch;margin:0 auto 28px}
+.play{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);text-decoration:none;padding:12px 26px 12px 20px;border-radius:16px;text-align:left;box-shadow:0 10px 24px rgba(15,29,61,.22)}
+.play svg{flex:none}
+.play small{display:block;font-size:11px;opacity:.75;letter-spacing:.04em}
+.play b{font-size:19px;line-height:1.1}
+.meta{margin:18px 0 0;font-size:14px;color:var(--muted)}
+.meta span{margin:0 6px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-18px 0 0;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 8px;text-align:center;box-shadow:0 8px 22px rgba(15,29,61,.06)}
+.stat b{display:block;font:400 30px/1 "Anton",Impact,sans-serif;letter-spacing:.02em}
+.stat small{color:var(--muted);font-size:12px}
+
+/* features */
+section{padding:56px 0}
+h2{font:400 clamp(30px,8vw,44px)/1 "Anton",Impact,sans-serif;text-transform:uppercase;text-align:center;margin:0 0 10px}
+.faq{max-width:560px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.faq summary{font-weight:800;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--orange)}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{color:var(--muted);margin:8px 0 0;font-size:15px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:18px}
+.apps a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px;text-decoration:none;min-width:0}
+.apps img{width:48px;height:48px;border-radius:12px;flex:none}
+.apps span{display:flex;flex-direction:column;min-width:0;flex:1}
+.apps small{color:var(--orange);font-weight:800;font-size:11px;letter-spacing:.04em}
+.apps strong{font-size:16px;line-height:1.25}
+.apps em{font-style:normal;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.apps b{color:var(--orange);margin-left:auto}
+@media (max-width:360px){.apps{grid-template-columns:1fr}}
+.sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:36ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
+.grid li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 16px}
+.grid li.wide{grid-column:1/-1;display:flex;gap:14px;align-items:center}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin:0 0 12px;flex:none}
+.wide .ico{margin:0}
+.ico.c{background:color-mix(in srgb,var(--cyan) 16%,transparent);color:var(--cyan)}
+.ico.o{background:color-mix(in srgb,var(--orange) 16%,transparent);color:var(--orange)}
+.ico.p{background:color-mix(in srgb,var(--pink) 16%,transparent);color:var(--pink)}
+.grid strong{display:block;font-size:16px;line-height:1.3}
+.grid span{color:var(--muted);font-size:14px;line-height:1.45}
+.badge{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:#fff;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+section.tint{background:var(--soft)}
+
+/* maker */
+.maker{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;text-decoration:none;box-shadow:0 8px 22px rgba(15,29,61,.06)}
+.maker img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;border:3px solid #fff;box-shadow:0 4px 12px rgba(15,29,61,.18)}
+.maker small{display:block;color:var(--orange);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.maker strong{display:block;font-size:18px;line-height:1.25}
+.maker span{color:var(--muted);font-size:14px}
+.maker .go{margin-left:auto;font-size:22px;color:var(--orange);font-weight:800}
+
+/* final cta */
+.cta{background:#0f1d3d;color:#fff;text-align:center;border-radius:28px;padding:40px 22px;margin:0 20px;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:var(--orange);opacity:.25;filter:blur(30px);right:-60px;top:-60px}
+.cta h2{color:#fff;margin-bottom:8px}
+.cta p{color:#c9d3ea;margin:0 0 22px}
+.cta .play{background:#fff;color:#0f1d3d}
+
+footer{padding:36px 0 40px;text-align:center;color:var(--muted);font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin:0 0 12px}
+footer a{text-decoration:none;font-weight:600;color:var(--ink)}
+
+/* search pages */
+.hero.pg{padding:40px 0 0}
+.pg h1{font-size:clamp(42px,12vw,72px);line-height:1}
+.pg .tag{max-width:34ch}
+.shot{display:block;width:min(270px,70vw);margin:36px auto 0;border:7px solid #0f1d3d;border-bottom:0;border-radius:34px 34px 0 0;overflow:hidden;box-shadow:0 -6px 50px rgba(15,29,61,.16);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.read{max-width:560px;margin:0 auto}
+.read h2{text-align:left;margin:0 0 14px}
+.read p{margin:0 0 14px;color:var(--muted)}
+.read .faq p{margin:8px 0 0}
+.read p b,.rows b{color:var(--ink)}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{padding:16px 0;border-top:1px solid var(--line);color:var(--muted)}
+.rows li:first-child{border-top:0;padding-top:4px}
+.rows b{display:block;font-size:17px;line-height:1.35;margin-bottom:2px}
+.steps{counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:52px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:14px;font:400 32px/1 "Anton",Impact,sans-serif;color:var(--orange)}
+.steps li:first-child:before{top:2px}
+.next{display:grid;gap:10px}
+.next a{display:flex;justify-content:space-between;gap:12px;font-weight:600;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.next a:after{content:"\2192";color:var(--orange);font-weight:800}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/"><img src="/images/jz-browser-icon.png" alt="">JZ Browser</a>
+  <a class="get" href="https://play.google.com/store/apps/details?id=com.jz.browser">Get the app</a>
+</div></header>
+<main>
+  <div class="hero pg"><div class="wrap">
+    <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+    <span class="eyebrow">For low-RAM phones</span>
+    <h1>A lite browser for <span class="grad">1 GB RAM</span> phones</h1>
+    <p class="tag">JZ Browser is a small, free Android browser that stays usable on older phones.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.jz.browser">
+      <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M3 2.5v23a1 1 0 0 0 1.5.86l19.5-11.5a1 1 0 0 0 0-1.72L4.5 1.64A1 1 0 0 0 3 2.5z" fill="currentColor"/></svg>
+      <span><small>GET IT ON</small><b>Google Play</b></span>
+    </a>
+    <p class="meta">Free<span>·</span>Android<span>·</span>No sign-up</p>
+    <div class="shot"><img src="/page-home.jpg" width="720" height="900" alt="JZ Browser home page with Speed Dial on an Android phone"></div>
+  </div></div>
+<section><div class="wrap read">
+  <h2>Why old phones slow down</h2>
+  <p>A phone with 1 GB RAM shares that memory between Android, your apps and every page you open. Heavy pages full of ads and scripts use it up first, so scrolling gets rough and tabs reload.</p>
+  <p><b>JZ Browser keeps the load small.</b> The app itself takes little storage, and it blocks many ads before they load, so there is less for the phone to do.</p>
+</div></section>
+<section class="tint"><div class="wrap read">
+  <h2>What helps on 1 GB RAM</h2>
+  <ul class="rows">
+    <li><b>Ad blocker</b>Many ads and pop-ups never load.</li>
+    <li><b>Data Saver</b>Uses less mobile data while you browse.</li>
+    <li><b>Speed Dial</b>Open your usual sites in one tap, without searching each time.</li>
+    <li><b>Reading mode</b>Shows only the text and pictures of a long page.</li>
+  </ul>
+</div></section>
+<section><div class="wrap read">
+  <h2>Three quick tips</h2>
+  <ul class="rows steps">
+    <li><b>Close tabs you don't need</b>Every open tab holds memory.</li>
+    <li><b>Keep some storage free</b>Android slows down when storage is almost full.</li>
+    <li><b>Keep Android System WebView updated</b>Browsers like JZ use it to show pages. You update it in Google Play.</li>
+  </ul>
+</div></section>
+<section class="tint"><div class="wrap read">
+  <h2>Questions</h2>
+  <div class="faq"><details open><summary>Is JZ Browser free?</summary><p>Yes. The browser is free to use. Premium is optional.</p></details><details><summary>Does it work on phones with more RAM?</summary><p>Yes. It runs on new phones too, with the same features.</p></details><details><summary>Do I need an account?</summary><p>No. Install it and start browsing.</p></details></div>
+</div></section>
+<section><div class="wrap read">
+  <h2>More about JZ Browser</h2>
+  <nav class="next"><a href="/download-manager.html">Pause and resume downloads</a><a href="/ad-blocker.html">Browser with an ad blocker</a></nav>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <nav><a href="/">Home</a><a href="/about/">About the developer</a><a href="/jz-browser-privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+  © 2026 JZme · MD Jihad Mia · Bangladesh
+</div></footer>
+</body>
+</html>
